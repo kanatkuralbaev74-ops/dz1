@@ -1,0 +1,117 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+ul,ol{
+    list-style: none;
+}
+a{
+    text-decoration: none;
+}
+button{
+    border: none;
+    cursor: pointer;
+}
+.container{
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+    width: 100%;
+    background-color: #EFFAFA;
+}
+.header__block{
+    background-image: url(./img/header__baner.png);
+    width: 1397px;
+    height: 156px;
+    margin-left: auto;
+    margin-right: auto;
+}
+.main{
+    max-width: 1350px;
+    margin-left: auto;
+    margin-right: auto;
+    background-color: #EFFAFA;
+    position: static;
+    z-index: 2;
+}
+.main__profil_list{
+    padding-top: 68px;
+}
+.main__profil_box{
+border-radius: 5px;
+width: 1110px;
+height: 152px;
+background-color: #fff;
+display: flex;
+align-items: center;
+justify-content: space-between;
+margin-left: auto;
+margin-right: auto;
+margin-bottom: 24px;
+}
+.profil__item_title{
+font-family: "Spartan", sans-serif;
+font-weight: 700;
+font-size: 18px;
+line-height: 133%;
+color: #5ca5a5;
+}
+.profil__item_text{
+width: 266px;
+height: 24px;
+font-family: "Spartan", sans-serif;
+font-weight: 500;
+font-size: 15px;
+line-height: 160%;
+letter-spacing: -0.01em;
+color: #7c8f8f;
+}
+.profil__link_box{
+    margin-right: 40px;
+}
+.profil__link_item{
+font-family: "Spartan", sans-serif;
+font-weight: 700;
+font-size: 13px;
+line-height: 185%;
+letter-spacing: -0.01em;
+color: #5ca5a5;
+gap: 16px;
+background-color: #D4E9E9;
+}
+.profil__item__img{
+    margin-right: 14px;
+}
+.profil__item_box{
+    display: flex;
+    align-items: center;
+}
+.phone{
+    display: none;
+}
+.phone__img{
+    width: 327px;
+    margin-bottom: 16px;
+    margin-left: auto;
+    margin-right: auto;
+   
+
+}
+@media(max-width:375px){
+    .main__profil_list{
+        display: none;
+    }
+    .phone{
+        display: block;
+        padding-top: 32px;
+        align-items: center;
+        flex-wrap: wrap;
+        margin-left: auto;
+        margin-right: auto;
+    }
+    .phone__img{
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
